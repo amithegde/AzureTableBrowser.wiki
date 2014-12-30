@@ -1,4 +1,4 @@
-# Welcome to the AzureTableBrowser wiki!
+# Welcome to the Azure Table Browser wiki!
 
 ### Introduction:
 
