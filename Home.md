@@ -14,7 +14,7 @@ This tool came in to existence as I was looking for a fast and elegant tool to q
 - Filter through the tables and choose the one needed and click `Server Query`
 - `Count` lets you choose max number of rows to query from the table
 - Enter an `ODATA` query to filter entities on the server. Here is a guide on [writing queries](http://msdn.microsoft.com/en-us/library/windowsazure/ff683669.aspx) for azure Storage Table
-- Further, you can filter and aggregate data on the client side using plain LINQ query. Click on the `?` above the query textbox to get more info on this. [TextToLinq.cs](https://github.com/amithegde/AzureTableBrowser/blob/master/src/AzureTableBrowser/AzureTableBrowser/Helpers/TextToLinq.cs) is does the heavy lifting of parsing string to linq query and executing it on the data.
+- Further, you can filter and aggregate data on the client side using plain LINQ query. Click on the `?` above the query textbox to get more info on this. [TextToLinq.cs](https://github.com/amithegde/AzureTableBrowser/blob/master/src/AzureTableBrowser/AzureTableBrowser/Helpers/TextToLinq.cs) does the heavy lifting of parsing string to linq query and executing it on the data.
 - Empty the LINQ query textbox and click `LINQ Query` button again to reload the same data retrieved from server
 - Keep an eye at the left bottom to see how much time the query took and how many rows loaded
 - Right click on the grid after loading data to download it as CSV
